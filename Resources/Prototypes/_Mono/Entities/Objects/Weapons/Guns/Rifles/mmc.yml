@@ -87,7 +87,7 @@
     maxAngle: 62
     angleIncrease: 1
     angleDecay: 17
-    fireRate: 3
+    fireRate: 3.2
     selectedMode: SemiAuto
     damageModifier: 2.4
     availableModes:
