@@ -288,7 +288,7 @@
     angleIncrease: 14
     angleDecay: 5
     #damageModifier: 1.5
-    damageModifier: 1.6 # WOLFGATE: Makes gun a tiny bit better against shields)
+    damageModifier: 1.6 # WOLFGATE: Makes gun a tiny bit better against shields
     selectedMode: SemiAuto
     availableModes:
     - SemiAuto
