@@ -87,10 +87,8 @@
     maxAngle: 62
     angleIncrease: 1
     angleDecay: 17
-    #fireRate: 3
     fireRate: 3.2 # WOLFGATE: Maintains TTK intact
     selectedMode: SemiAuto
-    #damageModifier: 3
     damageModifier: 2.4 # WOLFGATE: Balances wolfgate arterial bleed wound
     availableModes:
     - SemiAuto
